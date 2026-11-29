@@ -1622,7 +1622,6 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
     <wire from="(80,8390)" to="(260,8390)"/>
     <wire from="(120,3990)" to="(120,4190)"/>
     <wire from="(300,5200)" to="(300,5210)"/>
-    <wire from="(440,8650)" to="(440,9230)"/>
     <wire from="(310,2330)" to="(310,2340)"/>
     <wire from="(320,5220)" to="(320,5240)"/>
     <wire from="(320,5860)" to="(320,5880)"/>
@@ -1640,7 +1639,6 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
     <wire from="(340,7910)" to="(360,7910)"/>
     <wire from="(340,8550)" to="(360,8550)"/>
     <wire from="(340,9190)" to="(360,9190)"/>
-    <wire from="(440,8650)" to="(460,8650)"/>
     <wire from="(280,170)" to="(300,170)"/>
     <wire from="(390,8910)" to="(420,8910)"/>
     <wire from="(340,5350)" to="(360,5350)"/>
@@ -2352,7 +2350,6 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
     <wire from="(60,910)" to="(60,1070)"/>
     <wire from="(340,6040)" to="(360,6040)"/>
     <wire from="(340,7320)" to="(360,7320)"/>
-    <wire from="(470,6490)" to="(490,6490)"/>
     <wire from="(310,2480)" to="(340,2480)"/>
     <wire from="(290,3750)" to="(310,3750)"/>
     <wire from="(60,7240)" to="(270,7240)"/>
@@ -2593,7 +2590,6 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
     <wire from="(340,3770)" to="(340,3820)"/>
     <wire from="(340,4410)" to="(340,4460)"/>
     <wire from="(200,5740)" to="(270,5740)"/>
-    <wire from="(470,6490)" to="(470,7650)"/>
     <wire from="(320,8360)" to="(320,8370)"/>
     <wire from="(310,7470)" to="(360,7470)"/>
     <wire from="(120,8360)" to="(310,8360)"/>
@@ -6376,6 +6372,125 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
       <a name="labelfont" val="Dialog plain 12"/>
       <a name="labelcolor" val="#000000"/>
     </comp>
+  
+    <comp lib="1" loc="(390,9700)" name="AND Gate">
+          <a name="facing" val="east"/>
+          <a name="width" val="1"/>
+          <a name="size" val="30"/>
+          <a name="inputs" val="8"/>
+          <a name="out" val="01"/>
+          <a name="label" val="SLTIU_alu"/>
+          <a name="labelfont" val="Dialog plain 12"/>
+          <a name="labelcolor" val="#000000"/>
+          <a name="negate0" val="true"/>
+          <a name="negate1" val="false"/>
+          <a name="negate2" val="false"/>
+          <a name="negate3" val="true"/>
+          <a name="negate4" val="true"/>
+          <a name="negate5" val="false"/>
+          <a name="negate6" val="true"/>
+          <a name="negate7" val="true"/>
+        </comp>
+    <comp lib="1" loc="(390,10100)" name="AND Gate">
+          <a name="facing" val="east"/>
+          <a name="width" val="1"/>
+          <a name="size" val="30"/>
+          <a name="inputs" val="8"/>
+          <a name="out" val="01"/>
+          <a name="label" val="BGEU_alu"/>
+          <a name="labelfont" val="Dialog plain 12"/>
+          <a name="labelcolor" val="#000000"/>
+          <a name="negate0" val="false"/>
+          <a name="negate1" val="false"/>
+          <a name="negate2" val="false"/>
+          <a name="negate3" val="false"/>
+          <a name="negate4" val="false"/>
+          <a name="negate5" val="true"/>
+          <a name="negate6" val="true"/>
+          <a name="negate7" val="true"/>
+        </comp>
+    <comp lib="1" loc="(700,9700)" name="OR Gate">
+          <a name="facing" val="east"/>
+          <a name="width" val="1"/>
+          <a name="size" val="30"/>
+          <a name="inputs" val="3"/>
+          <a name="out" val="01"/>
+          <a name="label" val=""/>
+          <a name="labelfont" val="Dialog plain 12"/>
+          <a name="labelcolor" val="#000000"/>
+          <a name="negate0" val="false"/>
+          <a name="negate1" val="false"/>
+          <a name="negate2" val="false"/>
+        </comp>
+    <comp lib="1" loc="(760,10100)" name="OR Gate">
+          <a name="facing" val="east"/>
+          <a name="width" val="1"/>
+          <a name="size" val="30"/>
+          <a name="inputs" val="3"/>
+          <a name="out" val="01"/>
+          <a name="label" val=""/>
+          <a name="labelfont" val="Dialog plain 12"/>
+          <a name="labelcolor" val="#000000"/>
+          <a name="negate0" val="false"/>
+          <a name="negate1" val="false"/>
+          <a name="negate2" val="false"/>
+        </comp>
+    <wire from="(360,9190)" to="(880,9190)"/>
+    <wire from="(880,9190)" to="(880,9660)"/>
+    <wire from="(880,9660)" to="(350,9660)"/>
+    <wire from="(360,9200)" to="(870,9200)"/>
+    <wire from="(870,9200)" to="(870,9670)"/>
+    <wire from="(870,9670)" to="(360,9670)"/>
+    <wire from="(160,9200)" to="(160,9680)"/>
+    <wire from="(160,9680)" to="(360,9680)"/>
+    <wire from="(140,9220)" to="(140,9690)"/>
+    <wire from="(140,9690)" to="(350,9690)"/>
+    <wire from="(120,9240)" to="(120,9710)"/>
+    <wire from="(120,9710)" to="(350,9710)"/>
+    <wire from="(100,9260)" to="(100,9720)"/>
+    <wire from="(100,9720)" to="(360,9720)"/>
+    <wire from="(80,9290)" to="(80,9730)"/>
+    <wire from="(80,9730)" to="(350,9730)"/>
+    <wire from="(60,9320)" to="(60,9740)"/>
+    <wire from="(60,9740)" to="(350,9740)"/>
+    <wire from="(880,9660)" to="(880,10060)"/>
+    <wire from="(880,10060)" to="(360,10060)"/>
+    <wire from="(870,9670)" to="(870,10070)"/>
+    <wire from="(870,10070)" to="(360,10070)"/>
+    <wire from="(160,9680)" to="(160,10080)"/>
+    <wire from="(160,10080)" to="(360,10080)"/>
+    <wire from="(140,9690)" to="(140,10090)"/>
+    <wire from="(140,10090)" to="(360,10090)"/>
+    <wire from="(120,9710)" to="(120,10110)"/>
+    <wire from="(120,10110)" to="(360,10110)"/>
+    <wire from="(100,9720)" to="(100,10120)"/>
+    <wire from="(100,10120)" to="(350,10120)"/>
+    <wire from="(80,9730)" to="(80,10130)"/>
+    <wire from="(80,10130)" to="(350,10130)"/>
+    <wire from="(60,9740)" to="(60,10140)"/>
+    <wire from="(60,10140)" to="(350,10140)"/>
+    <wire from="(440,9230)" to="(440,8670)"/>
+    <wire from="(440,8670)" to="(740,8670)"/>
+    <wire from="(740,8670)" to="(740,9690)"/>
+    <wire from="(740,9690)" to="(670,9690)"/>
+    <wire from="(390,9700)" to="(650,9700)"/>
+    <wire from="(650,9700)" to="(670,9700)"/>
+    <wire from="(650,9700)" to="(650,10100)"/>
+    <wire from="(650,10100)" to="(730,10100)"/>
+    <wire from="(390,10100)" to="(390,9710)"/>
+    <wire from="(390,9710)" to="(670,9710)"/>
+    <wire from="(670,9710)" to="(670,10110)"/>
+    <wire from="(670,10110)" to="(730,10110)"/>
+    <wire from="(700,9700)" to="(700,8660)"/>
+    <wire from="(700,8660)" to="(460,8660)"/>
+    <wire from="(460,8660)" to="(460,8650)"/>
+    <wire from="(470,7650)" to="(470,6510)"/>
+    <wire from="(470,6510)" to="(800,6510)"/>
+    <wire from="(800,6510)" to="(800,10090)"/>
+    <wire from="(800,10090)" to="(730,10090)"/>
+    <wire from="(760,10100)" to="(760,6500)"/>
+    <wire from="(760,6500)" to="(490,6500)"/>
+    <wire from="(490,6500)" to="(490,6490)"/>
   </circuit>
   <circuit name="◇单周期RISC-V">
     <a name="circuit" val="◇单周期RISC-V"/>
@@ -6703,7 +6818,6 @@ This file is intended to be loaded by Logisim http://logisim.altervista.org
     <wire from="(530,660)" to="(600,660)"/>
     <wire from="(200,290)" to="(250,290)"/>
     <wire from="(200,290)" to="(200,310)"/>
-    <wire from="(210,310)" to="(340,310)"/>
     <wire from="(340,270)" to="(340,310)"/>
     <wire from="(330,220)" to="(330,240)"/>
     <wire from="(470,280)" to="(560,280)"/>
@@ -9113,6 +9227,429 @@ fe0e14e3 a00893 73 800e13 fedc04b7 fff00413 1045413 84e4b3
       <a name="labelfont" val="Dialog plain 12"/>
       <a name="labelcolor" val="#000000"/>
     </comp>
+  
+    <comp lib="1" loc="(320,1080)" name="AND Gate">
+          <a name="facing" val="east"/>
+          <a name="width" val="1"/>
+          <a name="size" val="30"/>
+          <a name="inputs" val="8"/>
+          <a name="out" val="01"/>
+          <a name="label" val="BGEU_decode"/>
+          <a name="labelfont" val="Dialog plain 12"/>
+          <a name="labelcolor" val="#000000"/>
+          <a name="negate0" val="false"/>
+          <a name="negate1" val="false"/>
+          <a name="negate2" val="false"/>
+          <a name="negate3" val="false"/>
+          <a name="negate4" val="false"/>
+          <a name="negate5" val="false"/>
+          <a name="negate6" val="false"/>
+          <a name="negate7" val="false"/>
+        </comp>
+    <comp lib="0" loc="(100,1040)" name="Tunnel">
+          <a name="facing" val="east"/>
+          <a name="width" val="32"/>
+          <a name="label" val="IR"/>
+          <a name="labelfont" val="Dialog plain 12"/>
+        </comp>
+    <comp lib="0" loc="(180,1040)" name="Splitter">
+          <a name="facing" val="east"/>
+          <a name="fanout" val="1"/>
+          <a name="incoming" val="32"/>
+          <a name="appear" val="center"/>
+          <a name="bit0" val="none"/>
+          <a name="bit1" val="none"/>
+          <a name="bit2" val="none"/>
+          <a name="bit3" val="none"/>
+          <a name="bit4" val="none"/>
+          <a name="bit5" val="none"/>
+          <a name="bit6" val="none"/>
+          <a name="bit7" val="none"/>
+          <a name="bit8" val="none"/>
+          <a name="bit9" val="none"/>
+          <a name="bit10" val="none"/>
+          <a name="bit11" val="none"/>
+          <a name="bit12" val="none"/>
+          <a name="bit13" val="none"/>
+          <a name="bit14" val="0"/>
+          <a name="bit15" val="none"/>
+          <a name="bit16" val="none"/>
+          <a name="bit17" val="none"/>
+          <a name="bit18" val="none"/>
+          <a name="bit19" val="none"/>
+          <a name="bit20" val="none"/>
+          <a name="bit21" val="none"/>
+          <a name="bit22" val="none"/>
+          <a name="bit23" val="none"/>
+          <a name="bit24" val="none"/>
+          <a name="bit25" val="none"/>
+          <a name="bit26" val="none"/>
+          <a name="bit27" val="none"/>
+          <a name="bit28" val="none"/>
+          <a name="bit29" val="none"/>
+          <a name="bit30" val="none"/>
+          <a name="bit31" val="none"/>
+        </comp>
+    <comp lib="0" loc="(180,1050)" name="Splitter">
+          <a name="facing" val="east"/>
+          <a name="fanout" val="1"/>
+          <a name="incoming" val="32"/>
+          <a name="appear" val="center"/>
+          <a name="bit0" val="none"/>
+          <a name="bit1" val="none"/>
+          <a name="bit2" val="none"/>
+          <a name="bit3" val="none"/>
+          <a name="bit4" val="none"/>
+          <a name="bit5" val="none"/>
+          <a name="bit6" val="none"/>
+          <a name="bit7" val="none"/>
+          <a name="bit8" val="none"/>
+          <a name="bit9" val="none"/>
+          <a name="bit10" val="none"/>
+          <a name="bit11" val="none"/>
+          <a name="bit12" val="none"/>
+          <a name="bit13" val="0"/>
+          <a name="bit14" val="none"/>
+          <a name="bit15" val="none"/>
+          <a name="bit16" val="none"/>
+          <a name="bit17" val="none"/>
+          <a name="bit18" val="none"/>
+          <a name="bit19" val="none"/>
+          <a name="bit20" val="none"/>
+          <a name="bit21" val="none"/>
+          <a name="bit22" val="none"/>
+          <a name="bit23" val="none"/>
+          <a name="bit24" val="none"/>
+          <a name="bit25" val="none"/>
+          <a name="bit26" val="none"/>
+          <a name="bit27" val="none"/>
+          <a name="bit28" val="none"/>
+          <a name="bit29" val="none"/>
+          <a name="bit30" val="none"/>
+          <a name="bit31" val="none"/>
+        </comp>
+    <comp lib="0" loc="(180,1060)" name="Splitter">
+          <a name="facing" val="east"/>
+          <a name="fanout" val="1"/>
+          <a name="incoming" val="32"/>
+          <a name="appear" val="center"/>
+          <a name="bit0" val="none"/>
+          <a name="bit1" val="none"/>
+          <a name="bit2" val="none"/>
+          <a name="bit3" val="none"/>
+          <a name="bit4" val="none"/>
+          <a name="bit5" val="none"/>
+          <a name="bit6" val="none"/>
+          <a name="bit7" val="none"/>
+          <a name="bit8" val="none"/>
+          <a name="bit9" val="none"/>
+          <a name="bit10" val="none"/>
+          <a name="bit11" val="none"/>
+          <a name="bit12" val="0"/>
+          <a name="bit13" val="none"/>
+          <a name="bit14" val="none"/>
+          <a name="bit15" val="none"/>
+          <a name="bit16" val="none"/>
+          <a name="bit17" val="none"/>
+          <a name="bit18" val="none"/>
+          <a name="bit19" val="none"/>
+          <a name="bit20" val="none"/>
+          <a name="bit21" val="none"/>
+          <a name="bit22" val="none"/>
+          <a name="bit23" val="none"/>
+          <a name="bit24" val="none"/>
+          <a name="bit25" val="none"/>
+          <a name="bit26" val="none"/>
+          <a name="bit27" val="none"/>
+          <a name="bit28" val="none"/>
+          <a name="bit29" val="none"/>
+          <a name="bit30" val="none"/>
+          <a name="bit31" val="none"/>
+        </comp>
+    <comp lib="0" loc="(180,1070)" name="Splitter">
+          <a name="facing" val="east"/>
+          <a name="fanout" val="1"/>
+          <a name="incoming" val="32"/>
+          <a name="appear" val="center"/>
+          <a name="bit0" val="none"/>
+          <a name="bit1" val="none"/>
+          <a name="bit2" val="none"/>
+          <a name="bit3" val="none"/>
+          <a name="bit4" val="none"/>
+          <a name="bit5" val="none"/>
+          <a name="bit6" val="0"/>
+          <a name="bit7" val="none"/>
+          <a name="bit8" val="none"/>
+          <a name="bit9" val="none"/>
+          <a name="bit10" val="none"/>
+          <a name="bit11" val="none"/>
+          <a name="bit12" val="none"/>
+          <a name="bit13" val="none"/>
+          <a name="bit14" val="none"/>
+          <a name="bit15" val="none"/>
+          <a name="bit16" val="none"/>
+          <a name="bit17" val="none"/>
+          <a name="bit18" val="none"/>
+          <a name="bit19" val="none"/>
+          <a name="bit20" val="none"/>
+          <a name="bit21" val="none"/>
+          <a name="bit22" val="none"/>
+          <a name="bit23" val="none"/>
+          <a name="bit24" val="none"/>
+          <a name="bit25" val="none"/>
+          <a name="bit26" val="none"/>
+          <a name="bit27" val="none"/>
+          <a name="bit28" val="none"/>
+          <a name="bit29" val="none"/>
+          <a name="bit30" val="none"/>
+          <a name="bit31" val="none"/>
+        </comp>
+    <comp lib="0" loc="(180,1090)" name="Splitter">
+          <a name="facing" val="east"/>
+          <a name="fanout" val="1"/>
+          <a name="incoming" val="32"/>
+          <a name="appear" val="center"/>
+          <a name="bit0" val="none"/>
+          <a name="bit1" val="none"/>
+          <a name="bit2" val="none"/>
+          <a name="bit3" val="none"/>
+          <a name="bit4" val="none"/>
+          <a name="bit5" val="0"/>
+          <a name="bit6" val="none"/>
+          <a name="bit7" val="none"/>
+          <a name="bit8" val="none"/>
+          <a name="bit9" val="none"/>
+          <a name="bit10" val="none"/>
+          <a name="bit11" val="none"/>
+          <a name="bit12" val="none"/>
+          <a name="bit13" val="none"/>
+          <a name="bit14" val="none"/>
+          <a name="bit15" val="none"/>
+          <a name="bit16" val="none"/>
+          <a name="bit17" val="none"/>
+          <a name="bit18" val="none"/>
+          <a name="bit19" val="none"/>
+          <a name="bit20" val="none"/>
+          <a name="bit21" val="none"/>
+          <a name="bit22" val="none"/>
+          <a name="bit23" val="none"/>
+          <a name="bit24" val="none"/>
+          <a name="bit25" val="none"/>
+          <a name="bit26" val="none"/>
+          <a name="bit27" val="none"/>
+          <a name="bit28" val="none"/>
+          <a name="bit29" val="none"/>
+          <a name="bit30" val="none"/>
+          <a name="bit31" val="none"/>
+        </comp>
+    <comp lib="0" loc="(180,1100)" name="Splitter">
+          <a name="facing" val="east"/>
+          <a name="fanout" val="1"/>
+          <a name="incoming" val="32"/>
+          <a name="appear" val="center"/>
+          <a name="bit0" val="none"/>
+          <a name="bit1" val="none"/>
+          <a name="bit2" val="none"/>
+          <a name="bit3" val="none"/>
+          <a name="bit4" val="0"/>
+          <a name="bit5" val="none"/>
+          <a name="bit6" val="none"/>
+          <a name="bit7" val="none"/>
+          <a name="bit8" val="none"/>
+          <a name="bit9" val="none"/>
+          <a name="bit10" val="none"/>
+          <a name="bit11" val="none"/>
+          <a name="bit12" val="none"/>
+          <a name="bit13" val="none"/>
+          <a name="bit14" val="none"/>
+          <a name="bit15" val="none"/>
+          <a name="bit16" val="none"/>
+          <a name="bit17" val="none"/>
+          <a name="bit18" val="none"/>
+          <a name="bit19" val="none"/>
+          <a name="bit20" val="none"/>
+          <a name="bit21" val="none"/>
+          <a name="bit22" val="none"/>
+          <a name="bit23" val="none"/>
+          <a name="bit24" val="none"/>
+          <a name="bit25" val="none"/>
+          <a name="bit26" val="none"/>
+          <a name="bit27" val="none"/>
+          <a name="bit28" val="none"/>
+          <a name="bit29" val="none"/>
+          <a name="bit30" val="none"/>
+          <a name="bit31" val="none"/>
+        </comp>
+    <comp lib="1" loc="(250,1100)" name="NOT Gate">
+          <a name="facing" val="east"/>
+          <a name="width" val="1"/>
+          <a name="size" val="20"/>
+          <a name="out" val="01"/>
+          <a name="label" val=""/>
+          <a name="labelfont" val="Dialog plain 12"/>
+          <a name="labelcolor" val="#000000"/>
+        </comp>
+    <comp lib="0" loc="(180,1110)" name="Splitter">
+          <a name="facing" val="east"/>
+          <a name="fanout" val="1"/>
+          <a name="incoming" val="32"/>
+          <a name="appear" val="center"/>
+          <a name="bit0" val="none"/>
+          <a name="bit1" val="none"/>
+          <a name="bit2" val="none"/>
+          <a name="bit3" val="0"/>
+          <a name="bit4" val="none"/>
+          <a name="bit5" val="none"/>
+          <a name="bit6" val="none"/>
+          <a name="bit7" val="none"/>
+          <a name="bit8" val="none"/>
+          <a name="bit9" val="none"/>
+          <a name="bit10" val="none"/>
+          <a name="bit11" val="none"/>
+          <a name="bit12" val="none"/>
+          <a name="bit13" val="none"/>
+          <a name="bit14" val="none"/>
+          <a name="bit15" val="none"/>
+          <a name="bit16" val="none"/>
+          <a name="bit17" val="none"/>
+          <a name="bit18" val="none"/>
+          <a name="bit19" val="none"/>
+          <a name="bit20" val="none"/>
+          <a name="bit21" val="none"/>
+          <a name="bit22" val="none"/>
+          <a name="bit23" val="none"/>
+          <a name="bit24" val="none"/>
+          <a name="bit25" val="none"/>
+          <a name="bit26" val="none"/>
+          <a name="bit27" val="none"/>
+          <a name="bit28" val="none"/>
+          <a name="bit29" val="none"/>
+          <a name="bit30" val="none"/>
+          <a name="bit31" val="none"/>
+        </comp>
+    <comp lib="1" loc="(250,1110)" name="NOT Gate">
+          <a name="facing" val="east"/>
+          <a name="width" val="1"/>
+          <a name="size" val="20"/>
+          <a name="out" val="01"/>
+          <a name="label" val=""/>
+          <a name="labelfont" val="Dialog plain 12"/>
+          <a name="labelcolor" val="#000000"/>
+        </comp>
+    <comp lib="0" loc="(180,1120)" name="Splitter">
+          <a name="facing" val="east"/>
+          <a name="fanout" val="1"/>
+          <a name="incoming" val="32"/>
+          <a name="appear" val="center"/>
+          <a name="bit0" val="none"/>
+          <a name="bit1" val="none"/>
+          <a name="bit2" val="0"/>
+          <a name="bit3" val="none"/>
+          <a name="bit4" val="none"/>
+          <a name="bit5" val="none"/>
+          <a name="bit6" val="none"/>
+          <a name="bit7" val="none"/>
+          <a name="bit8" val="none"/>
+          <a name="bit9" val="none"/>
+          <a name="bit10" val="none"/>
+          <a name="bit11" val="none"/>
+          <a name="bit12" val="none"/>
+          <a name="bit13" val="none"/>
+          <a name="bit14" val="none"/>
+          <a name="bit15" val="none"/>
+          <a name="bit16" val="none"/>
+          <a name="bit17" val="none"/>
+          <a name="bit18" val="none"/>
+          <a name="bit19" val="none"/>
+          <a name="bit20" val="none"/>
+          <a name="bit21" val="none"/>
+          <a name="bit22" val="none"/>
+          <a name="bit23" val="none"/>
+          <a name="bit24" val="none"/>
+          <a name="bit25" val="none"/>
+          <a name="bit26" val="none"/>
+          <a name="bit27" val="none"/>
+          <a name="bit28" val="none"/>
+          <a name="bit29" val="none"/>
+          <a name="bit30" val="none"/>
+          <a name="bit31" val="none"/>
+        </comp>
+    <comp lib="1" loc="(250,1120)" name="NOT Gate">
+          <a name="facing" val="east"/>
+          <a name="width" val="1"/>
+          <a name="size" val="20"/>
+          <a name="out" val="01"/>
+          <a name="label" val=""/>
+          <a name="labelfont" val="Dialog plain 12"/>
+          <a name="labelcolor" val="#000000"/>
+        </comp>
+    <comp lib="0" loc="(100,1180)" name="Tunnel">
+          <a name="facing" val="east"/>
+          <a name="width" val="1"/>
+          <a name="label" val="ALUl"/>
+          <a name="labelfont" val="Dialog plain 12"/>
+        </comp>
+    <comp lib="1" loc="(160,1180)" name="NOT Gate">
+          <a name="facing" val="east"/>
+          <a name="width" val="1"/>
+          <a name="size" val="20"/>
+          <a name="out" val="01"/>
+          <a name="label" val=""/>
+          <a name="labelfont" val="Dialog plain 12"/>
+          <a name="labelcolor" val="#000000"/>
+        </comp>
+    <comp lib="1" loc="(360,1160)" name="AND Gate">
+          <a name="facing" val="east"/>
+          <a name="width" val="1"/>
+          <a name="size" val="30"/>
+          <a name="inputs" val="2"/>
+          <a name="out" val="01"/>
+          <a name="label" val="BGEU_taken"/>
+          <a name="labelfont" val="Dialog plain 12"/>
+          <a name="labelcolor" val="#000000"/>
+          <a name="negate0" val="false"/>
+          <a name="negate1" val="false"/>
+        </comp>
+    <comp lib="1" loc="(360,1240)" name="OR Gate">
+          <a name="facing" val="east"/>
+          <a name="width" val="1"/>
+          <a name="size" val="30"/>
+          <a name="inputs" val="2"/>
+          <a name="out" val="01"/>
+          <a name="label" val=""/>
+          <a name="labelfont" val="Dialog plain 12"/>
+          <a name="labelcolor" val="#000000"/>
+          <a name="negate0" val="false"/>
+          <a name="negate1" val="false"/>
+        </comp>
+    <wire from="(190,1040)" to="(290,1040)"/>
+    <wire from="(190,1050)" to="(290,1050)"/>
+    <wire from="(190,1060)" to="(290,1060)"/>
+    <wire from="(190,1070)" to="(290,1070)"/>
+    <wire from="(190,1090)" to="(290,1090)"/>
+    <wire from="(190,1100)" to="(230,1100)"/>
+    <wire from="(250,1100)" to="(290,1100)"/>
+    <wire from="(190,1110)" to="(230,1110)"/>
+    <wire from="(250,1110)" to="(290,1110)"/>
+    <wire from="(190,1120)" to="(230,1120)"/>
+    <wire from="(250,1120)" to="(290,1120)"/>
+    <wire from="(100,1040)" to="(180,1040)"/>
+    <wire from="(180,1040)" to="(180,1120)"/>
+    <wire from="(100,1180)" to="(140,1180)"/>
+    <wire from="(320,1080)" to="(320,1150)"/>
+    <wire from="(320,1150)" to="(330,1150)"/>
+    <wire from="(160,1180)" to="(300,1180)"/>
+    <wire from="(300,1180)" to="(300,1170)"/>
+    <wire from="(300,1170)" to="(330,1170)"/>
+    <wire from="(340,310)" to="(450,310)"/>
+    <wire from="(450,310)" to="(450,1250)"/>
+    <wire from="(450,1250)" to="(330,1250)"/>
+    <wire from="(360,1160)" to="(360,1230)"/>
+    <wire from="(360,1230)" to="(330,1230)"/>
+    <wire from="(360,1240)" to="(50,1240)"/>
+    <wire from="(50,1240)" to="(50,280)"/>
+    <wire from="(50,280)" to="(210,280)"/>
+    <wire from="(210,280)" to="(210,310)"/>
   </circuit>
   <circuit name="◇控制信号自动生成">
     <a name="circuit" val="◇控制信号自动生成"/>
@@ -9712,7 +10249,6 @@ fe0e14e3 a00893 73 800e13 fedc04b7 fff00413 1045413 84e4b3
     <wire from="(310,2300)" to="(350,2300)"/>
     <wire from="(310,2940)" to="(350,2940)"/>
     <wire from="(320,7660)" to="(320,7700)"/>
-    <wire from="(430,1290)" to="(430,1840)"/>
     <wire from="(300,4540)" to="(330,4540)"/>
     <wire from="(340,7150)" to="(360,7150)"/>
     <wire from="(80,1530)" to="(80,1630)"/>
@@ -9750,7 +10286,6 @@ fe0e14e3 a00893 73 800e13 fedc04b7 fff00413 1045413 84e4b3
     <wire from="(320,2770)" to="(350,2770)"/>
     <wire from="(330,8230)" to="(350,8230)"/>
     <wire from="(280,170)" to="(310,170)"/>
-    <wire from="(430,1290)" to="(450,1290)"/>
     <wire from="(60,2080)" to="(270,2080)"/>
     <wire from="(120,5910)" to="(270,5910)"/>
     <wire from="(60,800)" to="(270,800)"/>
@@ -9804,7 +10339,6 @@ fe0e14e3 a00893 73 800e13 fedc04b7 fff00413 1045413 84e4b3
     <wire from="(280,4260)" to="(320,4260)"/>
     <wire from="(100,1660)" to="(260,1660)"/>
     <wire from="(310,4620)" to="(340,4620)"/>
-    <wire from="(450,6050)" to="(470,6050)"/>
     <wire from="(330,1450)" to="(350,1450)"/>
     <wire from="(330,3370)" to="(350,3370)"/>
     <wire from="(330,5930)" to="(350,5930)"/>
@@ -9919,7 +10453,6 @@ fe0e14e3 a00893 73 800e13 fedc04b7 fff00413 1045413 84e4b3
     <wire from="(330,5060)" to="(330,5110)"/>
     <wire from="(220,6160)" to="(220,6410)"/>
     <wire from="(290,7790)" to="(340,7790)"/>
-    <wire from="(450,6050)" to="(450,6960)"/>
     <wire from="(140,2900)" to="(260,2900)"/>
     <wire from="(100,5530)" to="(100,5730)"/>
     <wire from="(120,5550)" to="(120,5750)"/>
@@ -14149,30 +14682,129 @@ fe0e14e3 a00893 73 800e13 fedc04b7 fff00413 1045413 84e4b3
           <a name="labelcolor" val="#000000"/>
         </comp>
         <wire from="(60,8170)" to="(60,8410)"/>
-    <wire from="(60,8410)" to="(350,8410)"/>
+    <wire from="(60,8410)" to="(340,8410)"/>
     <wire from="(80,8200)" to="(80,8420)"/>
-    <wire from="(80,8420)" to="(350,8420)"/>
+    <wire from="(80,8420)" to="(340,8420)"/>
     <wire from="(100,8230)" to="(100,8430)"/>
     <wire from="(100,8430)" to="(350,8430)"/>
     <wire from="(120,8260)" to="(120,8440)"/>
     <wire from="(120,8440)" to="(350,8440)"/>
     <wire from="(140,8290)" to="(140,8450)"/>
-    <wire from="(140,8450)" to="(350,8450)"/>
+    <wire from="(140,8450)" to="(340,8450)"/>
     <wire from="(160,8320)" to="(160,8470)"/>
     <wire from="(160,8470)" to="(350,8470)"/>
     <wire from="(180,8350)" to="(180,8480)"/>
-    <wire from="(180,8480)" to="(350,8480)"/>
+    <wire from="(180,8480)" to="(340,8480)"/>
     <wire from="(200,8380)" to="(200,8490)"/>
-    <wire from="(200,8490)" to="(350,8490)"/>
+    <wire from="(200,8490)" to="(340,8490)"/>
     <wire from="(220,8130)" to="(220,8500)"/>
-    <wire from="(220,8500)" to="(350,8500)"/>
+    <wire from="(220,8500)" to="(340,8500)"/>
     <wire from="(240,8150)" to="(240,8510)"/>
-    <wire from="(240,8510)" to="(350,8510)"/>
+    <wire from="(240,8510)" to="(340,8510)"/>
     <wire from="(380,8460)" to="(410,8460)"/>
     <wire from="(410,8460)" to="(410,8660)"/>
-    <wire from="(440,2880)" to="(440,8680)"/>
     <wire from="(440,8680)" to="(410,8680)"/>
-    <wire from="(460,8670)" to="(460,2880)"/>
+    <wire from="(440,8670)" to="(460,8670)"/>
+  
+    <comp lib="1" loc="(380,9000)" name="AND Gate">
+          <a name="facing" val="east"/>
+          <a name="width" val="1"/>
+          <a name="size" val="30"/>
+          <a name="inputs" val="8"/>
+          <a name="out" val="01"/>
+          <a name="label" val="SLTIU_decode"/>
+          <a name="labelfont" val="Dialog plain 12"/>
+          <a name="labelcolor" val="#000000"/>
+          <a name="negate0" val="true"/>
+          <a name="negate1" val="false"/>
+          <a name="negate2" val="false"/>
+          <a name="negate3" val="true"/>
+          <a name="negate4" val="true"/>
+          <a name="negate5" val="false"/>
+          <a name="negate6" val="true"/>
+          <a name="negate7" val="true"/>
+        </comp>
+    <comp lib="1" loc="(620,9000)" name="OR Gate">
+          <a name="facing" val="east"/>
+          <a name="width" val="1"/>
+          <a name="size" val="30"/>
+          <a name="inputs" val="2"/>
+          <a name="out" val="01"/>
+          <a name="label" val=""/>
+          <a name="labelfont" val="Dialog plain 12"/>
+          <a name="labelcolor" val="#000000"/>
+          <a name="negate0" val="false"/>
+          <a name="negate1" val="false"/>
+        </comp>
+    <comp lib="1" loc="(700,9200)" name="OR Gate">
+          <a name="facing" val="east"/>
+          <a name="width" val="1"/>
+          <a name="size" val="30"/>
+          <a name="inputs" val="2"/>
+          <a name="out" val="01"/>
+          <a name="label" val=""/>
+          <a name="labelfont" val="Dialog plain 12"/>
+          <a name="labelcolor" val="#000000"/>
+          <a name="negate0" val="false"/>
+          <a name="negate1" val="false"/>
+        </comp>
+    <comp lib="1" loc="(780,9400)" name="OR Gate">
+          <a name="facing" val="east"/>
+          <a name="width" val="1"/>
+          <a name="size" val="30"/>
+          <a name="inputs" val="2"/>
+          <a name="out" val="01"/>
+          <a name="label" val=""/>
+          <a name="labelfont" val="Dialog plain 12"/>
+          <a name="labelcolor" val="#000000"/>
+          <a name="negate0" val="false"/>
+          <a name="negate1" val="false"/>
+        </comp>
+    <wire from="(440,3430)" to="(560,3430)"/>
+    <wire from="(560,3430)" to="(560,8680)"/>
+    <wire from="(560,8680)" to="(440,8680)"/>
+    <wire from="(200,8490)" to="(200,8960)"/>
+    <wire from="(200,8960)" to="(340,8960)"/>
+    <wire from="(180,8480)" to="(180,8970)"/>
+    <wire from="(180,8970)" to="(350,8970)"/>
+    <wire from="(160,8470)" to="(160,8980)"/>
+    <wire from="(160,8980)" to="(350,8980)"/>
+    <wire from="(140,8450)" to="(140,8990)"/>
+    <wire from="(140,8990)" to="(340,8990)"/>
+    <wire from="(120,8440)" to="(120,9010)"/>
+    <wire from="(120,9010)" to="(340,9010)"/>
+    <wire from="(100,8430)" to="(100,9020)"/>
+    <wire from="(100,9020)" to="(350,9020)"/>
+    <wire from="(80,8420)" to="(80,9030)"/>
+    <wire from="(80,9030)" to="(340,9030)"/>
+    <wire from="(60,8410)" to="(60,9040)"/>
+    <wire from="(60,9040)" to="(340,9040)"/>
+    <wire from="(380,9000)" to="(500,9000)"/>
+    <wire from="(500,9000)" to="(520,9000)"/>
+    <wire from="(520,9000)" to="(590,9000)"/>
+    <wire from="(590,9000)" to="(590,8990)"/>
+    <wire from="(460,8670)" to="(460,9010)"/>
+    <wire from="(460,9010)" to="(590,9010)"/>
+    <wire from="(620,9000)" to="(620,2880)"/>
+    <wire from="(620,2880)" to="(460,2880)"/>
+    <wire from="(500,9000)" to="(500,9190)"/>
+    <wire from="(500,9190)" to="(670,9190)"/>
+    <wire from="(430,1840)" to="(430,1310)"/>
+    <wire from="(430,1310)" to="(680,1310)"/>
+    <wire from="(680,1310)" to="(680,9210)"/>
+    <wire from="(680,9210)" to="(670,9210)"/>
+    <wire from="(700,9200)" to="(700,1300)"/>
+    <wire from="(700,1300)" to="(450,1300)"/>
+    <wire from="(450,1300)" to="(450,1290)"/>
+    <wire from="(520,9000)" to="(520,9390)"/>
+    <wire from="(520,9390)" to="(750,9390)"/>
+    <wire from="(450,6960)" to="(450,6080)"/>
+    <wire from="(450,6080)" to="(760,6080)"/>
+    <wire from="(760,6080)" to="(760,9410)"/>
+    <wire from="(760,9410)" to="(750,9410)"/>
+    <wire from="(780,9400)" to="(780,6060)"/>
+    <wire from="(780,6060)" to="(470,6060)"/>
+    <wire from="(470,6060)" to="(470,6050)"/>
   </circuit>
   <circuit name="◆ALU">
     <a name="circuit" val="◆ALU"/>
