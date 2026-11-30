@@ -25,7 +25,7 @@ public class GateGeom {
         Loader loader = new Loader(null);
         // load an existing project so its libraries (including the built-in
         // wiring/gates library) are populated
-        String circPath = args.length > 0 ? args[0] : "circuits/cpu21-riscv -单周期24+4ccab指令(me).circ";
+        String circPath = args.length > 0 ? args[0] : "circuits/cpu21-riscv.circ";
         java.io.File in = new java.io.File(circPath);
         if (in.getAbsoluteFile().getParentFile() != null) {
             System.setProperty("user.dir", in.getAbsoluteFile().getParentFile().getAbsolutePath());
