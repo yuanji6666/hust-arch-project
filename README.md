@@ -87,29 +87,27 @@ This application was configured to use a bundled Java Runtime Environment but th
 
 三个 jar（`logisim.jar`、`cs3410.jar`、`riscv-probe.jar`）放在项目根目录，不进 git。启动器会把工作目录固定在根目录，Logisim 才能找到电路引用的库。
 
-**Windows**
+**Windows 启动贪吃蛇**
 
-双击 `Run-Logisim.cmd`，然后「文件 → 打开」选电路；
-或者把 `.circ` 文件拖到 `Run-Logisim.cmd` 上。
-
-演示直接拖 `demo\snake\snake.circ`。
-
-启动器按这个顺序找 Java：
-
-1. `C:\Program Files\Eclipse Adoptium\jdk-17.0.20.101-hotspot\bin\javaw.exe`
-2. `%JAVA_HOME%\bin\javaw.exe`
-3. PATH 中的 `javaw`
-
-没有的话安装 Eclipse Temurin JDK 17：<https://adoptium.net/temurin/releases/?version=17>
+1. 安装 [Eclipse Temurin JDK 17](https://adoptium.net/temurin/releases/?version=17)。`Run-Logisim.cmd` 按这个顺序找 Java：
+   1. `C:\Program Files\Eclipse Adoptium\jdk-17.0.20.101-hotspot\bin\javaw.exe`
+   2. `%JAVA_HOME%\bin\javaw.exe`
+   3. PATH 里的 `javaw`
+2. 确认项目根目录（和 `Run-Logisim.cmd` 同一层）有这三个文件。它们不进 git，`cs3410.jar` 和 `riscv-probe.jar` 从课设资料包里拿：
+   - `logisim.jar`
+   - `cs3410.jar`
+   - `riscv-probe.jar`
+3. 把 `demo\snake\snake.circ` 拖到 `Run-Logisim.cmd` 上。也可以先双击 `Run-Logisim.cmd`，再选「文件 → 打开」，打开同一个文件。
+4. 弹出 “couldn't connect to the URL” 是 Logisim 在检查更新，关掉即可。若弹出「缺失库文件」，就是第 2 步的 jar 不在根目录。
+5. 看窗口左边的电路列表，当前必须是 **贪吃蛇**。双击下面的 CPU 小方块会钻进电路内部，液晶就不见了，再点左边的「贪吃蛇」回来。
+6. 点工具栏最左边的手指。
+7. 菜单「仿真 → 节拍频率」选 **512 Hz**。文件不记住频率，默认是 1 Hz，画面会像卡住。这一步要在启用时钟之前做。
+8. 「仿真 → 复位」（Ctrl+R），再「仿真 → 启用时钟」（Ctrl+K）。
+9. 等一两秒。亮绿是蛇头，深绿是身子，红块是食物。蛇先不动，等按屏幕下面的方向键。字写在每组正中间那一颗上，旁边的空按钮也算。吃到后右边数码管加 1。撞墙或咬到自己，整条蛇变成暗红色并停住，再 Ctrl+R 重来。
 
 **Mac**
 
-把 `.circ` 拖到 `Run-Logisim.command` 上。演示文件是 `demo/snake/snake.circ`。
-本机 JDK 17 在 `$HOME/Library/Java/temurin-17.jdk`。
-
-两边弹出 “couldn't connect to the URL” 都是 Logisim 检查更新，关掉即可。
-
-打开贪吃蛇之后：左边电路列表停在「贪吃蛇」，手指工具，仿真频率选 **512 Hz**，复位后再启用时钟。玩法见 `demo/snake/README.md`。
+把 `demo/snake/snake.circ` 拖到 `Run-Logisim.command` 上。本机 JDK 17 在 `$HOME/Library/Java/temurin-17.jdk`。打开之后的菜单和 Windows 相同，快捷键用 ⌘ 而不是 Ctrl。
 
 ### SSH 说明
 
