@@ -85,14 +85,31 @@ This application was configured to use a bundled Java Runtime Environment but th
 
 ### 启动方式
 
-**双击 `Run-Logisim.cmd`**，然后用 `文件 > 打开` 载入 `.circ`；
-或者**把 `.circ` 文件拖到 `Run-Logisim.cmd` 上**直接打开。
+三个 jar（`logisim.jar`、`cs3410.jar`、`riscv-probe.jar`）放在项目根目录，不进 git。启动器会把工作目录固定在根目录，Logisim 才能找到电路引用的库。
 
-启动器会自动按以下顺序定位 Java：
+**Windows**
+
+双击 `Run-Logisim.cmd`，然后「文件 → 打开」选电路；
+或者把 `.circ` 文件拖到 `Run-Logisim.cmd` 上。
+
+演示直接拖 `demo\snake\snake.circ`。
+
+启动器按这个顺序找 Java：
 
 1. `C:\Program Files\Eclipse Adoptium\jdk-17.0.20.101-hotspot\bin\javaw.exe`
 2. `%JAVA_HOME%\bin\javaw.exe`
 3. PATH 中的 `javaw`
+
+没有的话安装 Eclipse Temurin JDK 17：<https://adoptium.net/temurin/releases/?version=17>
+
+**Mac**
+
+把 `.circ` 拖到 `Run-Logisim.command` 上。演示文件是 `demo/snake/snake.circ`。
+本机 JDK 17 在 `$HOME/Library/Java/temurin-17.jdk`。
+
+两边弹出 “couldn't connect to the URL” 都是 Logisim 检查更新，关掉即可。
+
+打开贪吃蛇之后：左边电路列表停在「贪吃蛇」，手指工具，仿真频率选 **512 Hz**，复位后再启用时钟。玩法见 `demo/snake/README.md`。
 
 ### SSH 说明
 
@@ -125,16 +142,18 @@ Host github.com
 ```
 hust-arch-project/
 ├── README.md
-├── Run-Logisim.cmd              # 启动器（自动定位 Java，支持拖入 .circ）
-├── logisim.jar                  # Logisim 2.15.0.2 中文版（构建产物，已 gitignore）
-├── cs3410.jar                   # 第三方库：标准寄存器堆（已 gitignore）
-├── riscv-probe.jar              # 第三方库：指令探针 hust2020.Probe2（已 gitignore）
-├── circuits/                    # 电路文件（详见下）
-├── riscv-tools/                 # RISC-V 测试程序与工具（详见下）
-├── docs/                        # 任务解码表、任务书及其文本提取
-├── scripts/                     # 辅助脚本
-├── tools/                       # 自建工具（netlist 网表提取器）
-└── 2026秋硬件综合训练课设资料发布包/   # 课程原始资料包（只读参考，见下）
+├── Run-Logisim.cmd              # Windows 启动器
+├── Run-Logisim.command          # Mac 启动器
+├── logisim.jar                  # Logisim 2.15.0.2 中文版（不入库）
+├── cs3410.jar                   # 课程库（不入库）
+├── riscv-probe.jar              # 课程库（不入库）
+├── circuits/cpu21-riscv.circ    # 课设 CPU，主电路 ◇单周期RISC-V
+├── demo/snake/                  # 唯一的小项目：CPU 副本 + 彩色液晶贪吃蛇
+├── riscv-tools/                 # 测试程序与工具
+├── docs/                        # 任务书、编码和验收记录
+├── scripts/
+├── tools/
+└── 2026秋硬件综合训练课设资料发布包/   # 课程原始资料，只读
 ```
 
 > `logisim.jar` 必须与 `Run-Logisim.cmd` 同级（启动器用 `%~dp0logisim.jar` 定位）。
@@ -151,20 +170,15 @@ hust-arch-project/
 
 `circuits/` 下也保留了一份副本，用于直接打开该目录内的 `.circ` 时第 1 步就能命中。
 
-### circuits/ —— 电路文件
-
-仅保留 3 个，其余 9 个已删（都是空壳子电路、逐字节重复、或此三者的子集；内容仍在 git 历史的 `init` 提交里）：
+### circuits/ 与 demo/
 
 | 文件 | 定位 |
 |---|---|
-| **`circuits/cpu21-riscv -单周期24+4ccab指令(me).circ`** | **唯一的工作文件**。已实现基本 24 条 + `LUI`/`SRA`/`BLTU`/`LB`，并含单级中断(341 元件)与多级中断(385 元件)，内含官方中断测试程序 |
-| **`circuits/cpu21-riscv(answer).circ`** | **唯一的完整参考**。12 个文件中只有它有 `数据相关检测逻辑`、`寄存器有效逻辑`、`数据相关检测逻辑-重定向`、`流水线中断`、`动态分支预测`、`BTB表`、`MAX2` |
-| **`circuits/cpu21-riscv - 动态分支预测.circ`** | 另一条实现路线（`分支历史表`+`双位预测状态转换`），与 answer 的 `BTB表` 方案可对照 |
+| `circuits/cpu21-riscv.circ` | 课设电路。主电路是 `◇单周期RISC-V`。验收用的单周期、重定向、动态分支预测和中断都在这一份文件里 |
+| `demo/snake/snake.circ` | 演示。里面的 CPU 是上面那颗单周期 CPU 的副本，顶层电路 `贪吃蛇` 只负责液晶和方向键 |
+| `demo/snake/build.py` | 从课设电路重新生成演示文件。不要改 `circuits/cpu21-riscv.circ` |
 
-**`(me)` 的现状**：4 条差异化指令中只有 `LB` 已实现，缺 **`SLL`、`SLTIU`、`BGEU`**。
-
-> 已删除但可恢复：`单周期24条指令`、`单周期28条指令(含SRA_LUI_LB_BLTU)`（与前者 SHA256 `A1C5AAC4…` 逐字节相同，文件名骗人）、`单周期24+4ccab指令`、`单周期+单级中断`、`单周期+多级中断`、`理想流水线`、`气泡流水线`、`重定向流水线`、`重定向流水线+ccab`。
-> 恢复命令：`git checkout init -- "<文件名>"`
+演示不另做一颗 CPU。方向键进 `0x1000`，画一个方块是往 `0x900` / `0x904` 存数据，分数用 `ecall`（`a7=34`）送到原来的 LED 引脚。这些都是那颗 CPU 已有的读写和系统调用。
 
 ### riscv-tools/ —— 测试程序与工具
 
@@ -323,5 +337,4 @@ hust-arch-project/
   `重定向流水线` / `单周期+单级中断` / `单周期+多级中断` 子电路），规格均为 1024 字 × 32 位。
   测试时把 `.hex` 载入**对应子电路**的那个 ROM。
 
-> ⚠️ 程序能载入 ≠ 能跑通。若 CPU 未实现某条指令，载入含该指令的程序会导致译码错误、输出全错。
-> 这正是当前状态：4 条差异化指令中 `SLL`/`SLTIU`/`BGEU` 未实现，故这些测试程序暂时跑不出预期输出。
+> 程序能载入不等于这一颗 CPU 已经实现了对应指令。验收时以 `circuits/cpu21-riscv.circ` 里实际跑出的数码管和周期数为准。演示用的贪吃蛇只依赖基本指令里的运算、分支、访存和 `ecall`，不使用那 4 条差异化指令。
